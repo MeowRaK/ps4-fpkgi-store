@@ -1,19 +1,18 @@
 {
-  "generated_utc": "2026-11-22T14:48:09.591250+00:00",
+  "generated_utc": "2026-11-29T15:46:27.871866+00:00",
   "metadata_title_ids_after_filter": 49037,
-  "download_source_entries_read": 873,
-  "fpkgi_download_entries_after_filter": 868,
-  "unique_title_ids_with_download": 867,
-  "metadata_only_records": 48170,
+  "download_source_entries_read": 869,
+  "fpkgi_download_entries_after_filter": 834,
+  "unique_title_ids_with_download": 833,
+  "metadata_only_records": 48204,
   "excluded_entries": 4,
   "skipped_reasons": {
-    "missing_required_fields": 1,
-    "duplicate_mirror": 4
+    "missing_required_fields": 35
   },
   "source_reports": [
     {
       "source": "FPKGi Catalog Hub (public index)",
-      "entries_read": 873
+      "entries_read": 869
     },
     {
       "source": "GAMES_CUSTOM.json",

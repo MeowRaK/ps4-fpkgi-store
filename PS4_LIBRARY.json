@@ -17221,7 +17221,7 @@
     "name": "Amnesia: The Bunker",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "unknown",
+    "language_status": "English marked in source",
     "download_available": true,
     "download_count": 1
   },
@@ -17357,8 +17357,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA02670",
@@ -17527,7 +17527,7 @@
     "name": "Ancestors Legacy",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "unknown",
+    "language_status": "English marked in source",
     "download_available": true,
     "download_count": 1
   },
@@ -17564,8 +17564,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA13252",
@@ -19939,9 +19939,9 @@
     "name": "Another World: 20th Anniversary Edition",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA00748",
@@ -34754,8 +34754,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA14345",
@@ -35069,8 +35069,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA03482",
@@ -35590,7 +35590,7 @@
     "name": "Assassin's Creed: Rogue Remastered",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "unknown",
+    "language_status": "English marked in source",
     "download_available": true,
     "download_count": 1
   },
@@ -35897,8 +35897,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA17301",
@@ -37058,8 +37058,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA06099",
@@ -37076,8 +37076,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA09458",
@@ -37085,8 +37085,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA09460",
@@ -39542,8 +39542,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA01234",
@@ -39569,8 +39569,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA29347",
@@ -92858,8 +92858,8 @@
     "editions": "",
     "medium": "PS4 metadata",
     "language_status": "unknown",
-    "download_available": true,
-    "download_count": 1
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA33639",
@@ -93199,9 +93199,9 @@
     "name": "Dangerous Golf",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA05385",
@@ -94711,9 +94711,9 @@
     "name": "Darksiders Genesis",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA12988",
@@ -94747,9 +94747,9 @@
     "name": "Darksiders II: Deathinitive Edition",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA02420",
@@ -94828,9 +94828,9 @@
     "name": "Darkwood",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA29816",
@@ -95296,9 +95296,9 @@
     "name": "DAVE THE DIVER",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA45601",
@@ -95485,9 +95485,9 @@
     "name": "Day of the Tentacle Remastered",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA01991",
@@ -96286,9 +96286,9 @@
     "name": "Dead Cells",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA10485",
@@ -96673,9 +96673,9 @@
     "name": "Dead Island: Definitive Collection",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA03684",
@@ -96799,9 +96799,9 @@
     "name": "Dead Nation: Apocalypse Edition",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA00482",
@@ -97123,9 +97123,9 @@
     "name": "Dead Rising",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA04671",
@@ -97150,9 +97150,9 @@
     "name": "Dead Rising 2",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA04672",
@@ -97177,9 +97177,9 @@
     "name": "Dead Rising 2: Off the Record",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA04673",
@@ -97555,9 +97555,9 @@
     "name": "Deadlight: Director's Cut",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA04460",
@@ -97735,9 +97735,9 @@
     "name": "Deadpool",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA03528",
@@ -98626,9 +98626,9 @@
     "name": "Death's Door",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA30424",
@@ -110299,9 +110299,9 @@
     "name": "Doom",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA15594",
@@ -110524,9 +110524,9 @@
     "name": "Doom 2",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA16541",
@@ -112189,9 +112189,9 @@
     "name": "Dragon Ball FighterZ",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA09072",
@@ -112459,9 +112459,9 @@
     "name": "Dragon Ball: Xenoverse",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA01341",
@@ -113017,9 +113017,9 @@
     "name": "Dragon Quest Builders",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA05235",
@@ -113062,9 +113062,9 @@
     "name": "Dragon Quest Builders 2",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA13561",
@@ -115240,9 +115240,9 @@
     "name": "Dredge",
     "editions": "",
     "medium": "PS4 metadata",
-    "language_status": "English marked in source",
-    "download_available": true,
-    "download_count": 1
+    "language_status": "unknown",
+    "download_available": false,
+    "download_count": 0
   },
   {
     "title_id": "CUSA35762",
